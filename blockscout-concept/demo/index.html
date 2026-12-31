@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blockscout concept live demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<style>
+/* the frame is as tall as the page, so the wheel always scrolls the case */
+html{overflow:hidden;color-scheme:light}html:not(.solo) #page>div>div{min-height:0!important}
+/* in a window of its own the page scrolls itself */
+html.solo{overflow:auto}
+::view-transition-old(root){animation:none}
+::view-transition-new(root){animation:wipe .8s cubic-bezier(.3,0,.1,1)}
+@keyframes wipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+</style>
+</head>
+<body><div id="root"></div><script src="app.js"></script></body>
+</html>
